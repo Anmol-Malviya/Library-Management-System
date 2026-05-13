@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: "YOUR_GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE",
+    google: "5zcpq5Fs5HQTZ15kDWHE7rQYA3-mxv3bVmvdfpGPR5c",
   }
 };
 
