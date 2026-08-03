@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Library Management System
 
-## Getting Started
+> A role-ready library operations platform for managing books, members, circulation and dashboard analytics.
 
-First, run the development server:
+[![Repository](https://img.shields.io/badge/GitHub-Anmol--Malviya-181717?logo=github)](https://github.com/Anmol-Malviya/Library-Management-System)
+![Status](https://img.shields.io/badge/status-active%20development-2563eb)
+
+## Overview
+
+A role-ready library operations platform for managing books, members, circulation and dashboard analytics. This README reflects the current repository structure and is intended to make local setup, evaluation and contribution straightforward.
+
+## Highlights
+
+- Clear, maintainable project structure
+- Responsive and user-focused experience
+- Modern development workflow
+- Environment-based configuration for secrets
+- Ready for continued feature development
+
+## Technology
+
+- Next.js 16
+- React 19
+- TypeScript
+- MongoDB
+- Mongoose
+- JWT
+- Zod
+- Recharts
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Anmol-Malviya/Library-Management-System.git
+cd Library-Management-System
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+If the repository contains a `package.json`:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Review `.env.example`, `.env.local.example`, or the project-specific configuration before starting. Never commit credentials or private keys.
 
-## Learn More
+## Available scripts
 
-To learn more about Next.js, take a look at the following resources:
+Use the scripts defined in `package.json` or the relevant platform build files. Common JavaScript commands are:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Start development mode |
+| `npm run build` | Create a production build |
+| `npm start` | Start the production server |
+| `npm run lint` | Run configured lint checks |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project status
 
-## Deploy on Vercel
+This project is under active development. Features and setup requirements may evolve as implementation continues.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Author
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built and maintained by [Anmol Malviya](https://github.com/Anmol-Malviya).
